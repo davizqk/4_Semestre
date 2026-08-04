@@ -1,0 +1,21 @@
+{
+  "taskpoin": [
+    {
+      "id": "1",
+      "descricao": "Revisar HTML Semântico"
+    },
+    {
+      "id": "2",
+      "descricao": "Revisar React"
+    },
+    {
+      "descricao": "dsaefcdsc",
+      "id": "04C--Fegdf4"
+    },
+    {
+      "descricao": "dsaefsa",
+      "id": "sCAHz2RO7vg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
