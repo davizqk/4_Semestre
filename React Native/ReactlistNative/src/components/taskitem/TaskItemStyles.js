@@ -1,6 +1,6 @@
 import { StyleSheet } from "react-native";
 
 
-export const TaskItemStyle = StyleSheet.create({
+export const TaskItemStyles = StyleSheet.create({
     
 })
