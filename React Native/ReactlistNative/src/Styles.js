@@ -3,15 +3,15 @@ import { StyleSheet } from "react-native";
 export const Styles = StyleSheet.create({
     safeArea: {
         flex: 1,
-        backgroundColor: "#fff"
+        backgroundColor: "#1D2135"
     },
   container: {
     flex: 1,
-    justifyContent: "center",
-    alignItems: "center",
+    paddingLeft: 20,
+    paddingRight: 20,
     backgroundColor: "#1D2135",
-    borderWidth: 3,
-    borderStyle: "solid",
-    borderColor: "red",
+    // borderWidth: 3,
+    // borderStyle: "solid",
+    // borderColor: "red",
   },
 });

@@ -1,11 +1,10 @@
-import { Text, View } from "react-native-web"
-import { FooterStyles} from "./FooterStyles"
-
+import { Text, View } from "react-native";
+import { FooterStyle } from "./FooterStyle";
 
 export const Footer = () => {
-    return (
-        <View style={FooterStyles.cardBox}>
-            <Text>Test Item Component</Text>
-        </View>
-    )
-}
+  return (
+    <View>
+      <Text>Footer Component</Text>
+    </View>
+  );
+};
